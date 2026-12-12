@@ -398,3 +398,75 @@ html {
         gap: 15px;
     }
 }
+
+/* Hero Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #07152e, #123f83);
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.intro {
+    color: #00d4ff;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #00d4ff;
+}
+
+.hero h2 {
+    color: #00d4ff;
+    font-size: 28px;
+}
+
+.hero-description {
+    color: #eeeeee;
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #00aaff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0077cc;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #00aaff;
+}
