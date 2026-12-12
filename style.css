@@ -470,3 +470,14 @@ html {
     background: transparent;
     border: 2px solid #00aaff;
 }
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #00d4ff;
+}
