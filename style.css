@@ -196,3 +196,24 @@ a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transpar
   html { scroll-behavior: auto; }
   *,*::before,*::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* Full-name footer branding */
+.footer .logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.28em;
+  max-width: 100%;
+  font-size: clamp(1.15rem, 3vw, 1.45rem);
+  letter-spacing: -0.7px;
+  white-space: nowrap;
+}
+.footer .logo span {
+  display: inline-block;
+  color: var(--accent);
+}
+@media (max-width: 420px) {
+  .footer .logo {
+    font-size: clamp(1.05rem, 5vw, 1.25rem);
+    letter-spacing: -0.5px;
+  }
+}
